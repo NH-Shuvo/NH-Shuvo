@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/NH-Shuvo/NH-Shuvo/main/banner.png" alt="Nahid Hasan Shuvo Banner" />
-</p>
-
 # 👋 Hi, I'm Nahid Hasan Shuvo  
 
 🎓 CSE Student | 💻 Python Developer | 🌐 Web Enthusiast | 🤖 Computer Vision Explorer  
