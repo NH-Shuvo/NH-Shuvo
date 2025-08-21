@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/NH-Shuvo/NH-Shuvo/main/banner.png" alt="Nahid Hasan Shuvo Banner" />
+  <img src="https://raw.githubusercontent.com/NH-Shuvo/NH-Shuvo/main/banner.png" alt="Banner" />
 </p>
 
 # 👋 Hi, I'm Nahid Hasan Shuvo  
