@@ -23,6 +23,7 @@
 ---
 
 ## 📌 Featured Projects
+- 📄 [Face recognization tool](https://github.com/NH-Shuvo/Face-Recognization) – A python model to recognize face based on trained data
 - 📄 [CV Builder App](#) – A Java & PDF-based CV generator  
 - 🏫 [School Management System](#) – Web app for managing students, teachers & results  
 - 🚁 [FPV Drone Tracker](#) – Object tracking system using OpenCV  
